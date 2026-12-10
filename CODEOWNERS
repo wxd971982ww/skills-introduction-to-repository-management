@@ -1,0 +1,14 @@
+# Core functionality
+/src/app.py @wxd971982ww
+/src/backend/database.py @wxd971982ww
+
+# Documentation
+*.md @wxd971982ww
+
+# Default owner for everything else
+* @wxd971982ww
+
+
+
+
+
